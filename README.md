@@ -89,6 +89,3 @@ npm run lint
 
 Keep all credentials in environment variables. Use least-privilege OAuth scopes, protect webhook endpoints with signature verification, and rotate any credential that has ever been committed or shared publicly.
 
-## License
-
-No license is currently specified. Add a license file if you want others to have explicit permission to reuse, modify or distribute this project.
